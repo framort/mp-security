@@ -2,7 +2,7 @@
 
 **Un antifurto costruito da zero, che avvisa anche quando è lui a stare male.**
 
-> Il codice è privato: queste immagini sono ricostruzioni: render di una casa inventata e dati inventati.
+> Il codice è privato: le immagini sono render di una casa inventata, con dati inventati.
 
 ![MP-Security](immagini/copertina.jpg)
 
